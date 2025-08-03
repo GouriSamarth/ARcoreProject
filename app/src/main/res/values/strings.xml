@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">AR Placement App for Android</string>
+    <string-array name="drill_options">
+        <item>Drill 1</item>
+        <item>Drill 2</item>
+        <item>Drill 3</item>
+    </string-array>
+</resources>
